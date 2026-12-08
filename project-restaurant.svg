@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Restaurant ordering website preview</title>
+  <desc id="desc">Illustration of a browser window showing a restaurant webpage with a header, menu cards, and a button.</desc>
+
+  <rect width="640" height="360" rx="18" fill="#f4f7fb"/>
+  <rect x="32" y="26" width="576" height="308" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+
+  <rect x="32" y="26" width="576" height="46" rx="14" fill="#172033"/>
+  <circle cx="58" cy="49" r="6" fill="#ff6b6b"/>
+  <circle cx="78" cy="49" r="6" fill="#ffd166"/>
+  <circle cx="98" cy="49" r="6" fill="#5eead4"/>
+  <rect x="130" y="39" width="300" height="20" rx="10" fill="#ffffff" opacity="0.18"/>
+
+  <rect x="58" y="94" width="220" height="22" rx="8" fill="#0b6e6e"/>
+  <rect x="58" y="126" width="300" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="58" y="146" width="250" height="12" rx="6" fill="#e2e8f0"/>
+
+  <rect x="58" y="186" width="120" height="120" rx="12" fill="#e6f4f3"/>
+  <rect x="190" y="186" width="120" height="120" rx="12" fill="#f4f7fb" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="322" y="186" width="120" height="120" rx="12" fill="#e6f4f3"/>
+  <rect x="454" y="186" width="128" height="120" rx="12" fill="#f4f7fb" stroke="#cbd5e1" stroke-width="2"/>
+
+  <circle cx="118" cy="230" r="25" fill="#0b6e6e" opacity="0.25"/>
+  <rect x="86" y="268" width="64" height="10" rx="5" fill="#0b6e6e" opacity="0.45"/>
+  <circle cx="250" cy="230" r="25" fill="#172033" opacity="0.18"/>
+  <rect x="218" y="268" width="64" height="10" rx="5" fill="#172033" opacity="0.32"/>
+  <circle cx="382" cy="230" r="25" fill="#0b6e6e" opacity="0.25"/>
+  <rect x="350" y="268" width="64" height="10" rx="5" fill="#0b6e6e" opacity="0.45"/>
+  <circle cx="518" cy="230" r="25" fill="#172033" opacity="0.18"/>
+  <rect x="486" y="268" width="64" height="10" rx="5" fill="#172033" opacity="0.32"/>
+
+  <rect x="440" y="104" width="140" height="40" rx="10" fill="#0b6e6e"/>
+  <rect x="464" y="120" width="92" height="10" rx="5" fill="#ffffff" opacity="0.9"/>
+</svg>

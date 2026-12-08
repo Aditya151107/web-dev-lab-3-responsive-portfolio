@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Responsive portfolio website preview</title>
+  <desc id="desc">Illustration of a portfolio webpage with a navigation bar, hero text, profile image, and a grid of cards.</desc>
+
+  <rect width="640" height="360" rx="18" fill="#eef6f5"/>
+  <rect x="30" y="24" width="580" height="312" rx="14" fill="#ffffff" stroke="#dbe4ee" stroke-width="2"/>
+
+  <rect x="30" y="24" width="580" height="44" rx="14" fill="#111827"/>
+  <circle cx="54" cy="46" r="6" fill="#ff6b6b"/>
+  <circle cx="74" cy="46" r="6" fill="#f59e0b"/>
+  <circle cx="94" cy="46" r="6" fill="#5eead4"/>
+  <rect x="120" y="37" width="120" height="18" rx="9" fill="#ffffff" opacity="0.22"/>
+  <rect x="430" y="39" width="42" height="14" rx="7" fill="#5eead4" opacity="0.8"/>
+  <rect x="482" y="39" width="42" height="14" rx="7" fill="#ffffff" opacity="0.28"/>
+  <rect x="534" y="39" width="42" height="14" rx="7" fill="#ffffff" opacity="0.28"/>
+
+  <rect x="58" y="98" width="210" height="20" rx="8" fill="#0f766e"/>
+  <rect x="58" y="128" width="250" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="58" y="148" width="205" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="58" y="180" width="92" height="28" rx="8" fill="#0f766e"/>
+  <rect x="160" y="180" width="76" height="28" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+
+  <circle cx="480" cy="142" r="54" fill="#ccfbf1"/>
+  <circle cx="480" cy="128" r="20" fill="#0f766e"/>
+  <path d="M445 184c0-22 16-36 35-36s35 14 35 36z" fill="#0f766e"/>
+
+  <rect x="58" y="232" width="120" height="74" rx="10" fill="#f8fafc" stroke="#dbe4ee" stroke-width="2"/>
+  <rect x="194" y="232" width="120" height="74" rx="10" fill="#f8fafc" stroke="#dbe4ee" stroke-width="2"/>
+  <rect x="330" y="232" width="120" height="74" rx="10" fill="#f8fafc" stroke="#dbe4ee" stroke-width="2"/>
+  <rect x="466" y="232" width="110" height="74" rx="10" fill="#f8fafc" stroke="#dbe4ee" stroke-width="2"/>
+
+  <circle cx="88" cy="254" r="11" fill="#0f766e" opacity="0.3"/>
+  <rect x="76" y="276" width="62" height="8" rx="4" fill="#0f766e" opacity="0.55"/>
+  <circle cx="224" cy="254" r="11" fill="#f59e0b" opacity="0.45"/>
+  <rect x="212" y="276" width="62" height="8" rx="4" fill="#111827" opacity="0.32"/>
+  <circle cx="360" cy="254" r="11" fill="#0f766e" opacity="0.3"/>
+  <rect x="348" y="276" width="62" height="8" rx="4" fill="#0f766e" opacity="0.55"/>
+  <circle cx="496" cy="254" r="11" fill="#f59e0b" opacity="0.45"/>
+  <rect x="484" y="276" width="62" height="8" rx="4" fill="#111827" opacity="0.32"/>
+</svg>

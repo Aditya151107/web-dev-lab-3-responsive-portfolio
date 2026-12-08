@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated profile portrait of Aditya</title>
+  <desc id="desc">A stylised portrait on a teal background with the name Aditya on a badge.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b6e6e"/>
+      <stop offset="1" stop-color="#172033"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="32" fill="url(#bg)"/>
+  <circle cx="326" cy="70" r="50" fill="#ffffff" opacity="0.10"/>
+  <circle cx="64" cy="330" r="78" fill="#ffffff" opacity="0.06"/>
+
+  <path d="M60 400c0-83 63-135 140-135s140 52 140 135H60z" fill="#172033"/>
+  <rect x="175" y="222" width="50" height="58" rx="18" fill="#e9b78d"/>
+  <circle cx="200" cy="168" r="72" fill="#f2c8a2"/>
+  <path d="M128 160c0-53 32-86 72-86s72 33 72 86c-12-28-35-40-72-40s-60 12-72 40z" fill="#172033"/>
+  <path d="M132 150c-8 30 2 62 18 78-16-28-18-54-10-78h-8z" fill="#172033"/>
+  <circle cx="128" cy="176" r="13" fill="#f2c8a2"/>
+  <circle cx="272" cy="176" r="13" fill="#f2c8a2"/>
+  <circle cx="176" cy="166" r="6" fill="#172033"/>
+  <circle cx="224" cy="166" r="6" fill="#172033"/>
+  <path d="M176 198c12 12 36 12 48 0" fill="none" stroke="#a8563d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M175 265l25 30 25-30" fill="none" stroke="#5eead4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="110" y="330" width="180" height="44" rx="12" fill="#ffffff" opacity="0.94"/>
+  <text x="200" y="359" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0b6e6e">ADITYA</text>
+</svg>
